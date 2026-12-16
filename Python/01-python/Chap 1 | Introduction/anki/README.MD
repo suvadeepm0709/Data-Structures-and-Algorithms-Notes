@@ -2,7 +2,7 @@
 
 Anki Tag ➡️ 01-introduction
 
-**Card 1 **: How can we print `"Hello , world!"` in python ?  
+**Card 1**: How can we print `"Hello , world!"` in python ?  
 
 **Solution**:
 

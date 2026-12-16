@@ -74,12 +74,49 @@ message[0] = "X" # This will cause an error
 
 in the above code we try to reassign just the first character of the string .This will cause a `TypeError` because strings are immutable. We cannot change individual characters we can only reassign the entire string
 
-**Q**: How can we reverse a string in Python ? 
+**Q**: Declare the outputs of the following 
+
+```python
+my_string1 = "Hello , World!"
+print(my_string1[1:5]) 
+
+my_string2 ="Leetcode"
+print(my_string[:3]) 
+
+my_string3 = "Leetcode"
+print(my_string3[4:]) 
+
+my_string4 = "Leetcode"
+print(my_string4[:]) 
+
+my_string5 = "Hello"
+print(my_string5[::-1]) 
+
+my_string6 = "Leetcode"
+print(my_string6[:])
+
+```
 
 **Solution**:
 
 ```python
-my_string = "Hello"
-print(my_string[::-1]) # Output : olleH
+my_string1 = "Hello , World!"
+print(my_string1[1:5]) # Output : ello
+
+my_string2 ="Leetcode"
+print(my_string[:3]) # Output :Lee
+
+my_string3 = "Leetcode"
+print(my_string3[4:]) #Output : Code
+
+my_string4 = "Leetcode"
+print(my_string4[:]) #Output : Leetcode
+
+my_string5 = "Hello"
+print(my_string5[::-1]) #Output : olleH
+
+my_string6 = "Leetcode"
+print(my_string6[:]) #Output : Leetcode
+
 ```
 

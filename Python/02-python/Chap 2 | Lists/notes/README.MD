@@ -69,7 +69,7 @@
 
 - List slicing syntax is similar to string slicing
 
-  ```
+  ```python
   my_list = [1,2,3,4,5]
   print(my_list[1:3]) # Output : [2,3]
   print(my_list[:3]) # Output : [1,2,3]
@@ -85,11 +85,9 @@
 
 - `pop()` ➡️ removes and returns the last element of the list
 
-  - If the list is already empty, we will get an `IndexError`.
   - We can also pass an integer to `pop()` to remove an element at a specific index.
-  - If we `pop(index)` an index that is out of bounds
   - Time Complexity ➡️ O(1)
-
+  
 - `insert()` ➡️ inserts an element at a specified index in the list
 
   - If the index is too large, the element will be inserted at the end of the list.
@@ -103,7 +101,7 @@
 
 - `remove()`: Removes the first occurrence of a specified element from the list.
 
-  - Time complexity: O(n), where nn is the length of the list.
+  - Time complexity: O(n), where n is the length of the list.
 
 - `extend()`: Adds the elements of another list to the end of the list.
 

@@ -2,6 +2,26 @@
 
 Anki Tag ➡️ 02-variables
 
+**Card 1**: Declare a variable callled `message` which holds the value `"Hello , world!"`
+
+**Solution**:
+
+```py
+message = "Hello , world!"
+```
+
+**Card 2**: In python what is the syntax to declare variables 
+
+**Solution**:
+
+Snake casing 
+
+```pytho
+my_name = "Suvadeep"
+```
+
+
+
 **Q**: How can we assign multiple varibles in a single line in Python ? 
 
 **Solution**:

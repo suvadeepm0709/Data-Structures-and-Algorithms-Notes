@@ -20,14 +20,3 @@ print(add(x,y)) => 7
 - Global scope
   - variables declared outside of any function have a global scope and they can be accessed from the program including inside functions
 
-## Default Arguments
-
-```python
-def greet(name ="world"): 
-  print("Hello "+ name + "!")
-  
-  
-greet() #Hello World
-greet("Bob") #Hello Bob
-```
-

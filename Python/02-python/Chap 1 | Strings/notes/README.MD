@@ -4,7 +4,7 @@
 
 - The function `len()` returns the number of characters in the string
 
-  ```
+  ```python
   my_str ="Leetcode"
   print(len(my_str)) # Output ➡️ 8
   ```
@@ -13,14 +13,14 @@
 
 - We can access individual characters from a string using String indexing
 
-  ```
+  ```python
   my_str = "Hello"
   print(my_str[0]) # Output ➡️ H
   ```
 
 ## Looping over a string
 
-```
+```python
 my_string = "Hello ,World!"
 for i in range(len(my_string)):
   print(my_string[i])
@@ -28,7 +28,7 @@ for i in range(len(my_string)):
 
 ## String Looping Shorthand
 
-```
+```python
 my_string = "Hello"
 for char in my_string:
   print(char)
@@ -36,7 +36,7 @@ for char in my_string:
 
 - The code will output:
 
-  ```
+  ```bash
   H
   e
   l
@@ -48,7 +48,7 @@ for char in my_string:
 
 - When we use the `+` operator with two strings Python joins them together to create a new string
 
-  ```
+  ```python
   str ="Hello"
   str2 = "World!"
   print(str + str2) # Output : Hello , world
@@ -58,47 +58,47 @@ for char in my_string:
 
 - In this example we are extracting the substring from index 1 to index 5 (not excluding 5) from the string "Hello , World!"
 
-  ```
+  ```python
   my_string = "Hello , World!"
   print(my_string[1:5]) # Output : ello
   ```
 
 - If we dont specify the start its equivalent to starting from the beginning of the string
 
-  ```
+  ```python
   my_string ="Leetcode"
   print(my_string[:3]) # Output :Lee
   ```
 
 - If we dont specify the end its equivalent to ending at the end of the string
 
-  ```
+  ```python
   my_string = "Leetcode"
   print(my_string[4:]) #Output : Code
   ```
 
 - If we dont specify either we get the entire string
 
-  ```
+  ```python
   my_string = "Leetcode"
   print(my_string[:]) #Output : Leetcode
   ```
 
 - By not specifying the starting index or the ending index and setting the step to -1 the string will be reversed
 
-  ```
+  ```python
   my_string = "Hello"
   print(my_string[::-1]) #Output : olleH
   ```
 
 - if we dont specify either we get the entire string
 
-  ```
+  ```python
   my_string = "Leetcode"
   print(my_string[:]) #Output : Leetcode
   ```
 
-- Syntax : `start, stop,end`
+- Syntax : `start, stop(exclusive) ,end`
 
 ## Strings are Immutable
 
