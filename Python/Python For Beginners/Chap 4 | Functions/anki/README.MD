@@ -2,7 +2,7 @@
 
 Anki ➡️ 04-functions
 
-**Q**: Define a function that adds 2 numbers ( x and y both integers) and returns the sum of the 2 integers (returns int)
+**Q1**: Define a function that adds 2 numbers ( x and y both integers) and returns the sum of the 2 integers (returns int)
 
 **Solution**:
 
@@ -12,7 +12,7 @@ def add(x:int,y:int)-> int:
 print(add(x,y)) ➡️ 7
 ```
 
-**Q**: Explain the following terms ? 
+**Q2**: Explain the following terms ? 
 
 - Local Scope
 - Parameters
