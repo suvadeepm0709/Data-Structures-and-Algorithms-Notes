@@ -22,9 +22,9 @@ in a compiled language the code is converted to machine code before it is run
 
 **Solution**:
 
-in an interpreted language the code is executed line by line by an interpreter usually in another language 
+in an interpreted language the code is executed line by line by an interpreter usually written  in another language 
 
-**Q**: Python is an interpreted language or compiled language ? 
+**Q3**: Python is an interpreted language or compiled language ? 
 
 **Solution**:
 

@@ -2,7 +2,7 @@
 
 Anki Tag ➡️ 02-variables
 
-**Card 1**: Declare a variable callled `message` which holds the value `"Hello , world!"`
+**Card 1**: Declare a variable called `message` which holds the value `"Hello , world!"`
 
 **Solution**:
 
@@ -10,13 +10,13 @@ Anki Tag ➡️ 02-variables
 message = "Hello , world!"
 ```
 
-**Card 2**: In python what is the syntax to declare variables 
+**Card 2**: In python what is the convention to declare variables 
 
 **Solution**:
 
 Snake casing 
 
-```pytho
+```python
 my_name = "Suvadeep"
 ```
 
@@ -26,7 +26,7 @@ my_name = "Suvadeep"
 
 **Solution**:
 
-seperate the variables with a comma and the right hand side values with a a comma as well 
+seperate the variables with a comma and the right hand side values with a  comma as well 
 
 ```python
 msg1,msg2 = "Hello", "World"
@@ -43,7 +43,7 @@ print(type(10))
 # <class 'int'>
 ```
 
-**Q**: How can we declare a varible without a value ? 
+**Q**: How can we declare a variable without a value ? 
 
 **Solution**:
 

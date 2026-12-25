@@ -2,7 +2,7 @@
 
 Anki Tag ➡️ 03-math
 
-**Q**: Arithmatic Operators
+**Q1**: Arithmatic Operators
 
 | Operation | Result | Definition                                                   |
 | --------- | ------ | ------------------------------------------------------------ |
@@ -11,7 +11,7 @@ Anki Tag ➡️ 03-math
 | `7 % 2`   | `1`    | `%` ➡️ Modulas ➡️ returns the remainder of the division of the first operand by the second |
 | `7 **2`   | 49     | `**` ➡️ Exponentiation ➡️ Raises the first operand to the power of the second operand |
 
-**Q**:Shorthand Operators
+**Q2**:Shorthand Operators
 
 | shorthand operator | What it does ?   |
 | ------------------ | ---------------- |
@@ -23,7 +23,7 @@ Anki Tag ➡️ 03-math
 | `%=`               | count = count %  |
 | `**=`              | count = count ** |
 
-**Q**: Boolean operators 
+**Q3**: Boolean operators 
 
 **Solution**:
 
