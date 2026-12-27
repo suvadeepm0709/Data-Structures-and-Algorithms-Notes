@@ -1,4 +1,4 @@
-# Chap 16 | Sorted Dicts and Sorted Sets
+# Chap 8 | Sorted Dicts and Sorted Sets
 
 ## Sorted Dict Basics
 

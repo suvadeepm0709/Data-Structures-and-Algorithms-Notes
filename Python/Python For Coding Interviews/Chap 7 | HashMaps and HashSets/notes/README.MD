@@ -1,4 +1,4 @@
-# Chap 10 | HashMaps and HashSets
+# Chap 7 | HashMaps and HashSets
 
 ## Hash Map Basics
 

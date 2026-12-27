@@ -1,4 +1,6 @@
-# Heaps and Priority Queues
+# Chap 10 | Heaps and Priority Queues(Anki Notes)
+
+Tag ➡️ 10-heaps-and-priority-queues
 
 **Card 1**: What is a Heap or Priority Queue ? 
 

@@ -1,4 +1,4 @@
-# Chap 13 | Stacks and Queues
+# Chap 9 | Stacks and Queues
 
 ## Stack
 

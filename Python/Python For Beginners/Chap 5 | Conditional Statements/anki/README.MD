@@ -46,13 +46,23 @@ print(message) # This will print "Hello"
 
 **Solution**:
 
-A value is Falsy if it is
+When is a value considered falsy in Python?
 
-- False
-- None
-- 0
-- 0.0
-- "" (empty string)
-- [] (empty list)
-- Empty collection (empty tuple , empty set , empty dictionary)
+A value is falsy if it belongs to one of these three categories:
+
+1. False:
+   False, None
+
+2. Zero:
+   0, 0.0
+
+3. Empty:
+   ""  (empty string)
+   []  (empty list)
+   ()  (empty tuple)
+   {}  (empty dictionary)
+   set() (empty set)
+
+Mnemonic: F-Z-E
+False → Zero → Empty
 

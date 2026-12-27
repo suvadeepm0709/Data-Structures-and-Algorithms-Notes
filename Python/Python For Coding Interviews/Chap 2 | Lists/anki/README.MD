@@ -92,10 +92,10 @@ Syntax - start,end(exclusive), step
 
 **Card 7**:
 
-| Operation | What it does ?                                               | Does it modify the original list ? or a new list is created | Time Complexity                             |
-| --------- | ------------------------------------------------------------ | ----------------------------------------------------------- | ------------------------------------------- |
-| concat    | concatenates 2 list in python <br /><br />list1 = [1,2,3]<br />list2=[4,5,6]<br />result = list1+list2 #[1,2,3,4,5,6] | new list is created                                         | O(n+m)                                      |
-| extend    | adds the elements of another list to the end of the list<br />my_list = [1,2,3,4]<br />my_list.extend([5,6]) #[1,2,3,4,5,6] | modifies the original list                                  | O(m)<br />where m is the length of new list |
+| Operation | What it does ?                                               | Does it modify the original list ? or a new list is created | Time Complexity  and syntax                                  |
+| --------- | ------------------------------------------------------------ | ----------------------------------------------------------- | ------------------------------------------------------------ |
+| concat    | concatenates 2 list in python <br /><br />list1 = [1,2,3]<br />list2=[4,5,6]<br />result = list1+list2 #[1,2,3,4,5,6] | new list is created                                         | T: O(n+m)<br />syntax : list1+list2                          |
+| extend    | adds the elements of another list to the end of the list<br />my_list = [1,2,3,4]<br />my_list.extend([5,6]) #[1,2,3,4,5,6] | modifies the original list                                  | O(m)<br />where m is the length of new list<br />syntax : list1.extend(list2) |
 
 **Card 8**: Create an list of length 5 containing the elements 0 and state the time complexity of the operation 
 
