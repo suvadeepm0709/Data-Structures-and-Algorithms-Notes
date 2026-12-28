@@ -107,7 +107,7 @@ my_list =[0] * 5 #[0,0,0,0,0]
 
 Time Complexity - O(n) where n is the size of the resulting list , Here, `n = 5`, so the operation takes O(5) time.
 
-**Card 9**: What are the 3 ways to create shallow copies of a list 
+**Card 9**: Give  1 way we can  create shallow copy of a list 
 
 **Solution**:
 

@@ -100,9 +100,10 @@ def get_sum(head):
 ```python
 def get_sum(head):
     ans = 0
-    while head:
-        ans += head.val
-        head = head.next
+    dummy = head
+    while dummy:
+        ans += dummy.val
+        dummy = dummy.next
     
     return ans
 ```
@@ -132,3 +133,32 @@ class ListNode:
 The following image illustrate the point 
 
 ![02_linked_list_insertion](../../assets/02_linked_list_insertion.png)
+
+**Q5**: Suppose we have been given the pointer to the node at position `i-1` .We have to delete the node at position `i` . Complete the function `delete_node` which will delete the node at position `i`
+
+**Solution**:
+
+```python 
+class ListNode:
+  def __init__ (self,val):
+    self.val = val
+    self.next = None
+#Let prev_node be the node at position i-1
+def delete_node(prev_node):
+```
+
+**Solution**:
+
+```python
+class ListNode:
+  def __init__ (self,val):
+    self.val = val
+    self.next = None
+#Let prev_node be the node at position i-1
+def delete_node(prev_node):
+    prev_node.next = prev_node.next.next
+```
+
+Note ➡️
+
+When we have a reference to the node at `i-1` then deletion is O(1) .However without that reference we need to obtain the reference by iterating from the head , which for an arbitrary position is O(n) 

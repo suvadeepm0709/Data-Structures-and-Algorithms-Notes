@@ -129,9 +129,10 @@ Iterating forward through a linked list can be done with a simple loop. This is 
 ```python
 def get_sum(head):
     ans = 0
-    while head:
-        ans += head.val
-        head = head.next
+    dummy = head
+    while dummy:
+        ans += dummy.val
+        dummy = dummy.next
     
     return ans
 ```
@@ -140,6 +141,12 @@ Note ➡️
 
 - The final node's `next` pointer is `null`. Therefore, after doing `head = head.next` at the final node, `head` becomes `null` and the while loop ends.
 - Moving to `head.next` is the equivalent of iterating to the next element in an array. 
+
+Note ➡️
+
+- we usually want to keep a reference to the `head` to ensure we can always access any element
+- Sometimes, it's better to traverse using a "dummy" pointer and to keep `head` at the head.
+- Using the `dummy` pointer allows us to traverse the linked list without losing a reference to the `head`.
 
 ## Insertion at a point say i 
 
@@ -163,4 +170,18 @@ Note ➡️ it is unusual that we will have a pointer to the node at the positio
 
 ## Delete the node at position i 
 
-Lets say we want to delete the element at position i .  
+Lets say we want to delete the node at position i . Suppose we have been given the pointer to the node at position `i-1` say `prev_node` .The following code will delete the node at position `i` 
+
+```python 
+class ListNode:
+  def __init__ (self,val):
+    self.val = val
+    self.next = None
+#Let prev_node be the node at position i-1
+def delete_node(prev_node):
+    prev_node.next = prev_node.next.next
+```
+
+Note ➡️
+
+When we have a reference to the node at `i-1` then deletion is O(1) .However without that reference we need to obtain the reference by iterating from the head , which for an arbitrary position is O(n) 
