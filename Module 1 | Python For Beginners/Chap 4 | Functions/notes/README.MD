@@ -1,4 +1,4 @@
-# Functions
+# Chap 4 | Functions
 
 ## How to define a function ? 
 

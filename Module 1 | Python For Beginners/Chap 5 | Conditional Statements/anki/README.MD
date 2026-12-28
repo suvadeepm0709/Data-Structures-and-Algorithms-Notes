@@ -1,4 +1,4 @@
-# Anki Notes ➡️ Chap 5 | Conditional Statements
+# Chap 5 | Conditional Statements (Anki Notes)
 
 Anki ➡️ 05-conditional-statements
 

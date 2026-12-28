@@ -1,4 +1,4 @@
-# Anki Notes ➡️Chap 2 | Variables
+# Chap 2 | Variables(Anki Notes)
 
 Anki Tag ➡️ 02-variables
 

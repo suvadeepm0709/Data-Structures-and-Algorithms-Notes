@@ -1,4 +1,4 @@
-# Anki Notes ➡️ Chap 1 | Introduction
+# Chap 1 | Introduction(Anki Notes)
 
 Anki Tag ➡️ 01-introduction
 

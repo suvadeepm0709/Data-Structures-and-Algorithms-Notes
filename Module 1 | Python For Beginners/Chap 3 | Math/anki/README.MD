@@ -1,4 +1,4 @@
-# Anki ➡️ Chap 3 | Math
+# Chap 3 | Math(Anki Notes)
 
 Anki Tag ➡️ 03-math
 

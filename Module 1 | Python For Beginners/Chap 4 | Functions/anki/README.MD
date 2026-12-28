@@ -1,4 +1,4 @@
-# Anki Notes ➡️ Chap 4 | Functions
+# Chap 4 | Functions(Anki Notes)
 
 Anki ➡️ 04-functions
 

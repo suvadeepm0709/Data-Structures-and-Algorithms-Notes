@@ -1,4 +1,4 @@
-# Anki Notes ➡️ Chap 6 | Loops
+# Chap 6 | Loops(Anki Notes)
 
 Anki ➡️ 06-loops
 
