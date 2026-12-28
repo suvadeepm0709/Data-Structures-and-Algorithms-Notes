@@ -9,3 +9,5 @@
 | Chap 5 \| Conditionals Statements | [Link](https://github.com/suvadeepm0709/Data-Structures-and-Algorithms-Notes/tree/main/Module%201%20%7C%20Python%20For%20Beginners/Chap%205%20%7C%20Conditional%20Statements/notes) | [Link](https://github.com/suvadeepm0709/Data-Structures-and-Algorithms-Notes/tree/main/Module%201%20%7C%20Python%20For%20Beginners/Chap%205%20%7C%20Conditional%20Statements/anki) |
 | Chap 6 \| Loops                   | [Link](https://github.com/suvadeepm0709/Data-Structures-and-Algorithms-Notes/tree/main/Module%201%20%7C%20Python%20For%20Beginners/Chap%206%20%7C%20Loops/notes) | [Link](https://github.com/suvadeepm0709/Data-Structures-and-Algorithms-Notes/tree/main/Module%201%20%7C%20Python%20For%20Beginners/Chap%206%20%7C%20Loops/anki) |
 
+Link to Anki Deck  ➡️  [Link](https://github.com/suvadeepm0709/Data-Structures-and-Algorithms-Notes/tree/main/Module%201%20%7C%20Python%20Basics/Anki%20Deck)
+
