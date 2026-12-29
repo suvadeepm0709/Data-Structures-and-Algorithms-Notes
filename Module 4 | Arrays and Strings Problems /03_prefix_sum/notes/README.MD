@@ -27,6 +27,8 @@ prefix = [5, 7, 8, 14, 17, 25]
 \text{sum}(i,j) = prefix[j] - prefix[i-1]
 ```
 
+
+
 Alternatively, to avoid the out-of-bounds case when `i = 0`:
 
 
