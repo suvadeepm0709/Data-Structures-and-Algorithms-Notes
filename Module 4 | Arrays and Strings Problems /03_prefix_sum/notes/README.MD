@@ -22,10 +22,14 @@ prefix = [5, 7, 8, 14, 17, 25]
 - To calculate the sum from index `i` to index `j` (inclusive):
 
 **Formula:**
-$$
+
+```math
 \text{sum}(i,j) = prefix[j] - prefix[i-1]
-$$
+```
+
 Alternatively, to avoid the out-of-bounds case when `i = 0`:
+
+
 
 
 
