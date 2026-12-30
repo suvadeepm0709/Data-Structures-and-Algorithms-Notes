@@ -45,6 +45,18 @@ Given a string **s**, find if it is a palindrome. A string is considered a palin
 
 **Solution**:
 
+###### Algorithm ➡️
+
+1. Initialise two pointers:
+   - `left = 0`
+   - `right = len(s) - 1`
+2. While `left < right`:
+   - If `s[left] != s[right]`, return `False`.
+   - Increment `left` and decrement `right`.
+3. If all character pairs match, return `True`.
+
+###### Implementation ➡️
+
 ```python
 class Solution:
     def isPalindrome(self, s: str) -> bool:
@@ -59,25 +71,29 @@ class Solution:
         return True
 ```
 
-###### Algorithm
+###### Complexity ➡️
 
-1. Initialise two pointers:
-   - `left = 0`
-   - `right = len(s) - 1`
-2. While `left < right`:
-   - If `s[left] != s[right]`, return `False`.
-   - Increment `left` and decrement `right`.
-3. If all character pairs match, return `True`.
+- **Time** : \[O(n)\]
 
-###### Time and Space Complexity 
-
-- **Time** : O(n)
-
-- **Space** :O(1)
+- **Space** :\[O(1)\]
 
 **Q2** [Two Sum(Sorted Array)](https://www.hellointerview.com/learn/code/two-pointers/two-sum)
 
 **Solution**:
+
+###### Algorithm ➡️
+
+1. Initialise two pointers:
+   - `left = 0`
+   - `right = len(nums) - 1`
+2. While `left < right`:
+   - Calculate `curr = nums[left] + nums[right]`.
+   - If `curr == target`, return `True`.
+   - If `curr > target`, decrement `right`.
+   - If `curr < target`, increment `left`.
+3. If no pair is found, return `False`.
+
+###### Implementation ➡️
 
 ```python
 class Solution:
@@ -96,15 +112,30 @@ class Solution:
         return False
 ```
 
-Time  : O(n)
+###### Complexity
 
-Space : O(1)
+- Time  : \[O(n)\]
+
+- Space : \[O(1)\]
 
 **Q3**: [344.Reverse String](https://leetcode.com/problems/reverse-string/description/)
 
 Write a function that reverses a string. The input string is given as an array of characters `s`.You must do this by modifying the input array [in-place](https://en.wikipedia.org/wiki/In-place_algorithm) with `O(1)` extra memory.
 
 **Solution**:
+
+###### Algorithm ➡️
+
+1. Initialise two pointers:
+   - `left = 0`
+   - `right = len(s) - 1`
+2. While `left < right`:
+   - Swap `s[left]` and `s[right]`.
+   - Increment `left`.
+   - Decrement `right`.
+3. The string is reversed in-place.
+
+###### Implementation ➡️
 
 ```python
 class Solution:
@@ -120,9 +151,11 @@ class Solution:
             right -=1
 ```
 
-Time : O(n)
+###### Complexity ➡️
 
-Space :O(1)
+- Time : \[O(n)\]
+
+- Space :\[O(1)\]
 
 **Q4**: [977.Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/description/)
 
