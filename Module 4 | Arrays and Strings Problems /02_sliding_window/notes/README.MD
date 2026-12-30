@@ -178,7 +178,9 @@ $$
 
 **Overall Time Complexity:** O(n), assuming O(1) logic per window update.
 
-**Q1**: Given an array of positive integers `nums` and an integer `k`, find the length of the longest subarray whose sum is less than or equal to `k`. This is the problem we have been talking about above. We will now formally solve it.
+**Q1**: **Longest Subarray with Sum at most K**: 
+
+Given an array of positive integers `nums` and an integer `k`, find the length of the longest subarray whose sum is less than or equal to `k`. 
 
 Example:
 
@@ -223,14 +225,14 @@ def find_length(nums, k):
 
 ```
 
-
-
 ###### Complexity ➡️
 
-- **Time:** O(n)
-- **Space:** O(1)
+- **Time:** \[O(n)\]
+- **Space:**\[ O(1)\]
 
-**Q2**: Flip at most 1 0s: You are given a binary string `s` (a string containing only `"0"` and `"1"`). You may choose up to one `"0"` and flip it to a `"1"`. What is the length of the longest substring achievable that contains only `"1"`?
+**Q2**: **Longest Substring of 1s After Flipping at Most One 0**
+
+Flip at most 1 0s: You are given a binary string `s` (a string containing only `"0"` and `"1"`). You may choose up to one `"0"` and flip it to a `"1"`. What is the length of the longest substring achievable that contains only `"1"`?
 
 For example, given `s = "1101100111"`, the answer is `5`. If you perform the flip at index `2`, the string becomes `1111100111`.
 

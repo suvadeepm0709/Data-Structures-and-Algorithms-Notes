@@ -25,6 +25,39 @@ final_output = [1,3,4,5,6,7,20]
 
 Function Defination :
 
-```
+```python
 def combine(arr1,arr2):
 ```
+
+---
+
+## Sliding Window
+
+Q1 ➡️ Longest Subarray with Sum at Most K 
+
+Given an array of positive integers `nums` and an integer `k`, find the length of the longest subarray whose sum is less than or equal to `k`. 
+
+Example:
+
+`k = 8` , `nums = [3,1,2,7,4,2,1,1,5]`, Output : `4`
+
+Function defination : 
+
+```python  
+def find_length(nums, k):
+```
+
+
+
+**Q2**:**Longest Substring of 1s After Flipping at Most One 0**
+
+Flip at most 1 0s: You are given a binary string `s` (a string containing only `"0"` and `"1"`). You may choose up to one `"0"` and flip it to a `"1"`. What is the length of the longest substring achievable that contains only `"1"`?
+
+For example, given `s = "1101100111"`, the answer is `5`. If you perform the flip at index `2`, the string becomes `1111100111`.
+
+Function Definition: 
+
+```python
+def find_length(s):
+```
+
