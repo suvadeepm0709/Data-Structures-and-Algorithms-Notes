@@ -11,3 +11,20 @@
 | Merge Two Sorted Arrays       | Solve it on Python Compiler                                  |
 | 392.Is Subsequence            | [Question Link](https://leetcode.com/problems/is-subsequence/description/) |
 
+**Merge Two Sorted Arrays**
+
+Given two sorted integer arrays `arr1` and `arr2` , return a new array that combines both of them and is also sorted
+
+Example :
+
+```
+arr1 = [1,4,7,20]
+arr2 = [3,5,6]
+final_output = [1,3,4,5,6,7,20]
+```
+
+Function Defination :
+
+```
+def combine(arr1,arr2):
+```
