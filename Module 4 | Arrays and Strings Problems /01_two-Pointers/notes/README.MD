@@ -59,9 +59,21 @@ class Solution:
         return True
 ```
 
-Time : O(n)
+###### Algorithm
 
-Space :O(1)
+1. Initialise two pointers:
+   - `left = 0`
+   - `right = len(s) - 1`
+2. While `left < right`:
+   - If `s[left] != s[right]`, return `False`.
+   - Increment `left` and decrement `right`.
+3. If all character pairs match, return `True`.
+
+###### Time and Space Complexity 
+
+- **Time** : O(n)
+
+- **Space** :O(1)
 
 **Q2** [Two Sum(Sorted Array)](https://www.hellointerview.com/learn/code/two-pointers/two-sum)
 
