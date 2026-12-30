@@ -163,6 +163,20 @@ Given an integer array `nums` sorted in **non-decreasing** order, return *an arr
 
 **Solution**:
 
+###### Algorithm ➡️
+
+1. Initialise two pointers:
+   - `left = 0`
+   - `right = len(nums) - 1`
+2. Create a result array of size `n`, initialised with zeros.
+3. Iterate through the result array from right to left:
+   - Compare `abs(nums[left])` and `abs(nums[right])`.
+   - If the left element has a smaller absolute value, square the right element, place it at the current position, and decrement `right`.
+   - Otherwise, square the left element, place it at the current position, and increment `left`.
+4. Return the result array.
+
+###### Implementation ➡️
+
 ```python
 class Solution:
     def sortedSquares(self, nums: list[int]) -> list[int]:
@@ -181,9 +195,15 @@ class Solution:
         return my_list
 ```
 
-Time :O(n)
+###### Key Points ➡️
 
-Space :O(n)
+- We fill the result array **from right to left** because the largest absolute value produces the largest square
+
+###### Complexity ➡️
+
+- Time :\[O(n)\]
+
+- Space :\[O(n)\]
 
 ### Two Pointers Variant 2 ➡️
 

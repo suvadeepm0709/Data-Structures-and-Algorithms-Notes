@@ -123,3 +123,55 @@ class Solution:
 
 - Space :\[O(1)\]
 
+---
+
+**Q4**: [977.Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/description/)
+
+Given an integer array `nums` sorted in **non-decreasing** order, return *an array of **the squares of each number** sorted in non-decreasing order*.
+
+**Solution**:
+
+###### Algorithm ➡️
+
+1. Initialise two pointers:
+   - `left = 0`
+   - `right = len(nums) - 1`
+2. Create a result array of size `n`, initialised with zeros.
+3. Iterate through the result array from right to left:
+   - Compare `abs(nums[left])` and `abs(nums[right])`.
+   - If the left element has a smaller absolute value, square the right element, place it at the current position, and decrement `right`.
+   - Otherwise, square the left element, place it at the current position, and increment `left`.
+4. Return the result array.
+
+###### Implementation ➡️
+
+```python
+class Solution:
+    def sortedSquares(self, nums: list[int]) -> list[int]:
+        n = len(nums)
+        left = 0
+        right = n - 1
+        my_list = [0] * n
+        
+        for i in range(n-1,-1,-1):
+            if abs(nums[left]) < abs(nums[right]):
+                my_list[i] = nums[right] ** 2
+                right -= 1
+            else :
+                my_list[i] = nums[left] ** 2
+                left += 1
+        return my_list
+```
+
+###### Key Points ➡️
+
+- We fill the result array **from right to left** because the largest absolute value produces the largest square
+
+###### Complexity ➡️
+
+- Time :\[O(n)\]
+
+- Space :\[O(n)\]
+
+---
+
