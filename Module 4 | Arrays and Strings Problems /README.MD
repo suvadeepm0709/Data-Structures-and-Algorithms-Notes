@@ -61,3 +61,10 @@ Function Definition:
 def find_length(s):
 ```
 
+| Questions                         | Link                                                         |
+| --------------------------------- | ------------------------------------------------------------ |
+| 1004. Max Consecutive Ones Ⅲ      | [Question Link](https://leetcode.com/problems/max-consecutive-ones-iii/description/) |
+| 713. Subarray Product Less than K | [Question Link](https://leetcode.com/problems/subarray-product-less-than-k/description/) |
+| Max Sum Subarry of Size K         | [Question Link](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) |
+| 643. Maximum Average Subarray Ⅰ   | [Question Link](https://leetcode.com/problems/maximum-average-subarray-i/description/) |
+

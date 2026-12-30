@@ -107,7 +107,7 @@ def find_length(s):
 
 ---
 
-**Q3**: [Max Consecutive Ones Ⅲ](https://leetcode.com/problems/max-consecutive-ones-iii/description/)
+**Q3**: [1004. Max Consecutive Ones Ⅲ](https://leetcode.com/problems/max-consecutive-ones-iii/description/)
 
 Given a binary array `nums` and an integer `k`, return *the maximum number of consecutive* `1`*'s in the array if you can flip at most* `k` `0`'s.
 
@@ -152,7 +152,7 @@ class Solution:
 
 ---
 
-**Q4**: [Subarray Product Less than K](https://leetcode.com/problems/subarray-product-less-than-k/description/)
+**Q4**: [713.Subarray Product Less than K](https://leetcode.com/problems/subarray-product-less-than-k/description/)
 
 You are given an array of integers `nums` and an integer `k`.
 
