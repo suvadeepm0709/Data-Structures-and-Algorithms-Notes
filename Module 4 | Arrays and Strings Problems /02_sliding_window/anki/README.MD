@@ -152,3 +152,144 @@ class Solution:
 
 ---
 
+**Q4**: [Subarray Product Less than K](https://leetcode.com/problems/subarray-product-less-than-k/description/)
+
+You are given an array of integers `nums` and an integer `k`.
+
+Return the number of contiguous subarrays where the **product** of all the elements in the **subarray** is **strictly less** than `k`.
+
+**Solution**:
+
+###### Algorithm ➡️
+
+1. If `k <= 1`, return `0`.
+2. Initialise three variables:
+   - `left = 0` to track the left boundary.
+   - `curr = 1` to maintain the current window product.
+   - `ans = 0` to count valid subarrays.
+3. Iterate through the array using `right`:
+   - Multiply `curr` by `nums[right]` to expand the window.
+   - While `curr >= k`:
+     - Divide `curr` by `nums[left]`.
+     - Increment `left` to shrink the window.
+   - Add `right - left + 1` to `ans` to count all valid subarrays ending at `right`.
+4. Return `ans`.
+
+###### Implementation ➡️
+
+```python
+class Solution:
+    def numSubarrayProductLessThanK(self, nums: List[int], k: int) -> int:
+        if k <= 1:
+            return 0
+
+        ans = left = 0
+        curr = 1
+
+        for right in range(len(nums)):
+            curr *= nums[right]
+            while curr >= k:
+                curr //= nums[left]
+                left += 1
+                
+            ans += right - left + 1
+
+        return ans
+```
+
+###### Complexity ➡️
+
+- Time :\[O(n)\]
+- Space :\[O(1)\]
+
+---
+
+**Q5**: [Max Sum Subarry of size K](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1)
+
+Given an array of integers **arr[]** and a number **k**. Return the maximum sum of a subarray of size k
+
+**Solution**:
+
+###### Algorithm ➡️
+
+1. Initialise `curr = 0` to track the current window sum.
+2. Build the first window of size `k`:
+   - Iterate from index `0` to `k - 1`.
+   - Add each element to `curr`.
+3. Initialise `ans = curr` to store the maximum window sum.
+4. Slide the window through the remaining array:
+   - Add the new element `arr[i]` to `curr`.
+   - Remove the element leaving the window, `arr[i - k]`, from `curr`.
+   - Update `ans` with the maximum of `ans` and `curr`.
+5. return `ans`
+
+###### Implementation ➡️
+
+```python
+class Solution:
+    def maxSubarraySum(self, arr: list[int], k: int) -> int:
+        # code here 
+        curr = 0 
+        
+        for i in range(k):
+            curr += arr[i]
+        
+        ans = curr
+        
+        for i in range(k,len(arr)):
+            curr += arr[i]
+            curr -= arr[i-k]
+            ans = max(ans,curr)
+        return ans
+```
+
+###### Complexity
+
+-  Time :\[O(n)\]
+-  Space :\[O(1)\]
+
+---
+
+**Q6**: [643. Maximum Average Subarray Ⅰ](https://leetcode.com/problems/maximum-average-subarray-i/description/)
+
+You are given an integer array `nums` consisting of `n` elements, and an integer `k`.
+
+Find a contiguous subarray whose **length is equal to** `k` that has the maximum average value and return *this value*. Any answer with a calculation error less than `10-5` will be accepted.
+
+**Solution**:
+
+###### Algorithm ➡️
+
+1. Initialise `curr = 0` to track the current window sum.
+2. Build the first window of size `k`:
+   - Iterate from index `0` to `k - 1`.
+   - Add each element to `curr`.
+3. Initialise `ans = curr` to store the maximum window sum.
+4. Slide the window through the remaining array:
+   - Add the incoming element `nums[i]` to `curr`.
+   - Subtract the outgoing element `nums[i - k]` from `curr`.
+   - Update `ans` with the maximum of `ans` and `curr`.
+5. Return `ans / k` to get the maximum average.
+
+###### Implementation ➡️
+
+```python
+class Solution:
+    def findMaxAverage(self, nums: list[int], k: int) -> float:
+        curr = 0 
+        for i in range(k):
+            curr += nums[i]
+        ans = curr
+
+        for i in range(k,len(nums)):
+            curr += nums[i]
+            curr-= nums[i-k]
+            ans = max(ans,curr)
+        return ans/k
+```
+
+###### Complexity ➡️
+
+- Time :\[O(n)\]
+- Space : \[O(1)\]
+

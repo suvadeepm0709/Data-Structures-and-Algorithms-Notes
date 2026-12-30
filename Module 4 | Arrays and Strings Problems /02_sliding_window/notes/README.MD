@@ -435,7 +435,7 @@ def fn(arr, k):
     return ans
 ```
 
-**Q4**: [Max Sum Subarray of size K  ](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1)
+**Q5**: [Max Sum Subarray of size K  ](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1)
 
 Given an array of integers **arr[]** and a number **k**. Return the maximum sum of a subarray of size k
 
@@ -479,7 +479,7 @@ class Solution:
 -  Time :\[O(n)\]
 - Space :\[O(1)\]
 
-**Q5**:[643.Maximum Average Subarray Ⅰ](https://leetcode.com/problems/maximum-average-subarray-i/description/)
+**Q6**:[643.Maximum Average Subarray Ⅰ](https://leetcode.com/problems/maximum-average-subarray-i/description/)
 
 You are given an integer array `nums` consisting of `n` elements, and an integer `k`.
 
