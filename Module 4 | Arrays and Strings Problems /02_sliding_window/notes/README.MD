@@ -77,7 +77,7 @@
 - Keeping `3` while expanding the window would never produce a valid subarray.
 - Therefore, we can permanently discard `3` from future windows.
 
-### 7. Solving Problems with Sliding Window
+### Solving Problems with Sliding Window
 
 - When a problem asks you to find valid subarrays, think about **Sliding Window**.
 - Common problem types:
@@ -289,9 +289,14 @@ Given a binary array `nums` and an integer `k`, return *the maximum number of co
 
 ###### Algorithm ➡️
 
-
-
-
+1. Initialise `left = 0`, `curr = 0` and `ans = 0`.
+2. Iterate through the array using the `right` pointer.
+3. If `nums[right] == 0`, increment `curr` to count the zero.
+4. While `curr > k`:
+   - If `nums[left] == 0`, decrement `curr`.
+   - Increment `left` to shrink the window.
+5. Update `ans` with the maximum window length: `right - left + 1`.
+6. Return `ans`.
 
 ###### Implementation ➡️
 
@@ -336,10 +341,12 @@ class Solution:
   - Therefore, the number of valid subarrays ending at `right` equals the current window size.
 
 **Formula:**
-\[
+
+```math
 \text{Number of valid subarrays} = right - left + 1
-\]
-**Q3**:[Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/description/)
+```
+
+**Q4**:[Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/description/)
 
 You are given an array of integers `nums` and an integer `k`.
 

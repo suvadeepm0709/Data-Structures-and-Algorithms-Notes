@@ -107,5 +107,48 @@ def find_length(s):
 
 ---
 
+**Q3**: [Max Consecutive Ones Ⅲ](https://leetcode.com/problems/max-consecutive-ones-iii/description/)
 
+Given a binary array `nums` and an integer `k`, return *the maximum number of consecutive* `1`*'s in the array if you can flip at most* `k` `0`'s.
+
+**Solution**:
+
+###### Algorithm ➡️
+
+1. Initialise `left = 0`, `curr = 0` and `ans = 0`.
+2. Iterate through the array using the `right` pointer.
+3. If `nums[right] == 0`, increment `curr` to count the zero.
+4. While `curr > k`:
+   - If `nums[left] == 0`, decrement `curr`.
+   - Increment `left` to shrink the window.
+5. Update `ans` with the maximum window length: `right - left + 1`.
+6. Return `ans`.
+
+###### Implementation ➡️
+
+```python
+class Solution:
+    def longestOnes(self, nums: list[int], k: int) -> int:
+        left = 0 
+        curr = 0
+        ans = 0 
+
+        for right in range(len(nums)):
+            if nums[right]==0:
+                curr += 1
+            while curr > k :
+                if nums[left] == 0 :
+                    curr -= 1
+                left += 1
+            ans = max(ans,right - left + 1)
+        return ans
+        
+```
+
+###### Complexity ➡️
+
+- Time : \[O(n)\]
+- Space : \[O(1)\]
+
+---
 
