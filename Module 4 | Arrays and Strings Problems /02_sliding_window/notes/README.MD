@@ -178,3 +178,338 @@ $$
 
 **Overall Time Complexity:** O(n), assuming O(1) logic per window update.
 
+**Q1**: Given an array of positive integers `nums` and an integer `k`, find the length of the longest subarray whose sum is less than or equal to `k`. This is the problem we have been talking about above. We will now formally solve it.
+
+Example:
+
+`k = 8` , `nums = [3,1,2,7,4,2,1,1,5]`, Output : `4`
+
+Function defination : 
+
+```python  
+def find_length(nums, k):
+```
+
+**Solution**:
+
+###### Algorithm ➡️
+
+1. Initialise three variables:
+   - `left = 0` to track the left boundary.
+   - `curr = 0` to maintain the current window sum.
+   - `ans = 0` to store the maximum window length.
+2. Iterate through the array using `right`:
+   - Add `nums[right]` to `curr` to expand the window.
+   - While `curr > k`:
+     - Subtract `nums[left]` from `curr`.
+     - Increment `left` to shrink the window.
+   - Update `ans` with the maximum window length: `right - left + 1`.
+3. Return `ans`.
+
+###### Implementation ➡️
+
+```python
+def find_length(nums, k):
+    # curr is the current sum of the window
+    left = curr = ans = 0
+    for right in range(len(nums)):
+        curr += nums[right]
+        while curr > k:
+            curr -= nums[left]
+            left += 1
+        ans = max(ans, right - left + 1)
+    
+    return ans
+
+```
+
+
+
+###### Complexity ➡️
+
+- **Time:** O(n)
+- **Space:** O(1)
+
+**Q2**: Flip at most 1 0s: You are given a binary string `s` (a string containing only `"0"` and `"1"`). You may choose up to one `"0"` and flip it to a `"1"`. What is the length of the longest substring achievable that contains only `"1"`?
+
+For example, given `s = "1101100111"`, the answer is `5`. If you perform the flip at index `2`, the string becomes `1111100111`.
+
+Function Definition: 
+
+```python
+def find_length(s):
+```
+
+**Solution**:
+
+###### Algorithm ➡️
+
+1. Initialise three variables:
+   - `left = 0` to track the left boundary.
+   - `curr = 0` to track the number of zeros in the window.
+   - `ans = 0` to store the maximum window length.
+2. Iterate through the string using `right`:
+   - If `s[right] == "0"`, increment `curr`.
+   - While `curr > 1`:
+     - If `s[left] == "0"`, decrement `curr`.
+     - Increment `left` to shrink the window.
+   - Update `ans` with the maximum window length: `right - left + 1`.
+3. Return `ans`.
+
+###### Implementation ➡️
+
+```python
+def find_length(s):
+    # curr is the current number of zeros in the window
+    left = curr = ans = 0 
+    for right in range(len(s)):
+        if s[right] == "0":
+            curr += 1
+        while curr > 1:
+            if s[left] == "0":
+                curr -= 1
+            left += 1
+        ans = max(ans, right - left + 1)
+    
+    return ans
+```
+
+###### Complexity ➡️
+
+- Time : \[O(n)\]
+- Space :\[O(1)\]
+
+**Q3**:[Max Consecutive Ones Ⅲ](https://leetcode.com/problems/max-consecutive-ones-iii/description/)
+
+Given a binary array `nums` and an integer `k`, return *the maximum number of consecutive* `1`*'s in the array if you can flip at most* `k` `0`'s.
+
+**Solution**:
+
+###### Algorithm ➡️
+
+
+
+
+
+###### Implementation ➡️
+
+```python
+class Solution:
+    def longestOnes(self, nums: list[int], k: int) -> int:
+        left = 0 
+        curr = 0
+        ans = 0 
+
+        for right in range(len(nums)):
+            if nums[right]==0:
+                curr += 1
+            while curr > k :
+                if nums[left] == 0 :
+                    curr -= 1
+                left += 1
+            ans = max(ans,right - left + 1)
+        return ans
+        
+```
+
+###### Complexity ➡️
+
+- Time : \[O(n)\]
+- Space : \[O(1)\]
+
+## Number of Valid Subarrays
+
+- Sliding Window can also be used to **count the number of valid subarrays**.
+
+### Counting Valid Subarrays
+
+- Consider the current valid window `(left, right)`.
+- Fix the right boundary at `right`.
+  - The valid subarrays ending at `right` are:
+    - `(left, right)`
+    - `(left + 1, right)`
+    - `(left + 2, right)`
+    - ...
+    - `(right, right)`
+  - Therefore, the number of valid subarrays ending at `right` equals the current window size.
+
+**Formula:**
+\[
+\text{Number of valid subarrays} = right - left + 1
+\]
+**Q3**:[Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/description/)
+
+You are given an array of integers `nums` and an integer `k`.
+
+Return the number of contiguous subarrays where the **product** of all the elements in the **subarray** is **strictly less** than `k`.
+
+**Solution**:
+
+###### Algorithm ➡️
+
+1. If `k <= 1`, return `0`.
+2. Initialise three variables:
+   - `left = 0` to track the left boundary.
+   - `curr = 1` to maintain the current window product.
+   - `ans = 0` to count valid subarrays.
+3. Iterate through the array using `right`:
+   - Multiply `curr` by `nums[right]` to expand the window.
+   - While `curr >= k`:
+     - Divide `curr` by `nums[left]`.
+     - Increment `left` to shrink the window.
+   - Add `right - left + 1` to `ans` to count all valid subarrays ending at `right`.
+4. Return `ans`.
+
+###### Implementation ➡️
+
+```python
+class Solution:
+    def numSubarrayProductLessThanK(self, nums: List[int], k: int) -> int:
+        if k <= 1:
+            return 0
+
+        ans = left = 0
+        curr = 1
+
+        for right in range(len(nums)):
+            curr *= nums[right]
+            while curr >= k:
+                curr //= nums[left]
+                left += 1
+                
+            ans += right - left + 1
+
+        return ans
+```
+
+
+
+###### Complexity ➡️
+
+- Time :\[O(n)\]
+- Space :\[O(1)\]
+
+## Fixed-Size Sliding Window
+
+- Unlike dynamic windows, **fixed-size windows** have a specified length `k`.
+- The window always maintains exactly `k` elements.
+
+### Algorithm
+
+1. Build the first window using indices `0` to `k - 1`.
+
+2. Initialise `ans` with the first window's result.
+3. Iterate from `i = k` to the end of the array:
+   - Add `arr[i]` to the window.
+   - Remove `arr[i - k]` from the window.
+   - Update `ans`.
+4. Return `ans`
+
+### General Template
+
+```python
+def fn(arr, k):
+    curr = 0
+
+    # Build the first window
+    for i in range(k):
+        # Add arr[i] to the window
+
+    ans = curr
+
+    for i in range(k, len(arr)):
+        # Add arr[i] to the window
+        # Remove arr[i - k] from the window
+
+        # Update ans
+
+    return ans
+```
+
+**Q4**: [Max Sum Subarray of size K  ](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1)
+
+Given an array of integers **arr[]** and a number **k**. Return the maximum sum of a subarray of size k
+
+**Solution**:
+
+###### Algorithm ➡️
+
+1. Initialise `curr = 0` to track the current window sum.
+2. Build the first window of size `k`:
+   - Iterate from index `0` to `k - 1`.
+   - Add each element to `curr`.
+3. Initialise `ans = curr` to store the maximum window sum.
+4. Slide the window through the remaining array:
+   - Add the new element `arr[i]` to `curr`.
+   - Remove the element leaving the window, `arr[i - k]`, from `curr`.
+   - Update `ans` with the maximum of `ans` and `curr`.
+5. Return `ans`.
+
+###### Implementation ➡️
+
+```python
+class Solution:
+    def maxSubarraySum(self, arr: list[int], k: int) -> int:
+        # code here 
+        curr = 0 
+        
+        for i in range(k):
+            curr += arr[i]
+        
+        ans = curr
+        
+        for i in range(k,len(arr)):
+            curr += arr[i]
+            curr -= arr[i-k]
+            ans = max(ans,curr)
+        return ans
+```
+
+###### Complexity
+
+-  Time :\[O(n)\]
+- Space :\[O(1)\]
+
+**Q5**:[643.Maximum Average Subarray Ⅰ](https://leetcode.com/problems/maximum-average-subarray-i/description/)
+
+You are given an integer array `nums` consisting of `n` elements, and an integer `k`.
+
+Find a contiguous subarray whose **length is equal to** `k` that has the maximum average value and return *this value*. Any answer with a calculation error less than `10-5` will be accepted.
+
+**Solution**:
+
+###### Algorithm ➡️
+
+1. Initialise `curr = 0` to track the current window sum.
+2. Build the first window of size `k`:
+   - Iterate from index `0` to `k - 1`.
+   - Add each element to `curr`.
+3. Initialise `ans = curr` to store the maximum window sum.
+4. Slide the window through the remaining array:
+   - Add the incoming element `nums[i]` to `curr`.
+   - Subtract the outgoing element `nums[i - k]` from `curr`.
+   - Update `ans` with the maximum of `ans` and `curr`.
+5. Return `ans / k` to get the maximum average.
+
+###### Implementation ➡️
+
+```python
+class Solution:
+    def findMaxAverage(self, nums: list[int], k: int) -> float:
+        curr = 0 
+        for i in range(k):
+            curr += nums[i]
+        ans = curr
+
+        for i in range(k,len(nums)):
+            curr += nums[i]
+            curr-= nums[i-k]
+            ans = max(ans,curr)
+        return ans/k
+```
+
+###### Complexity ➡️
+
+- Time :\[O(n)\]
+- Space : \[O(1)\]
+
