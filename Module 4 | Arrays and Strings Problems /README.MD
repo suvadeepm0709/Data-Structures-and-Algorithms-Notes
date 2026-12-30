@@ -68,3 +68,26 @@ def find_length(s):
 | Max Sum Subarry of Size K         | [Question Link](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) |
 | 643. Maximum Average Subarray Ⅰ   | [Question Link](https://leetcode.com/problems/maximum-average-subarray-i/description/) |
 
+---
+
+## Prefix Sum
+
+**Range Sum Subquery**:
+
+Given an integer array `nums`, an array `queries` where `queries[i] = [x, y]` and an integer `limit`, return a boolean array that represents the answer to each query. A query is `true` if the sum of the subarray from `x` to `y` is less than `limit`, or `false` otherwise.
+
+For example, given `nums = [1, 6, 3, 2, 7, 2]`, `queries = [[0, 3], [2, 5], [2, 4]]`, and `limit = 13`, the answer is `[true, false, true]`. For each query, the subarray sums are `[12, 14, 12]`.
+
+```python
+def answer_queries(nums, queries, limit):
+```
+
+
+
+| Questions                                            | Link                                                         |
+| ---------------------------------------------------- | ------------------------------------------------------------ |
+| 2270.Number of ways to split Array                   | [Question Link](https://leetcode.com/problems/number-of-ways-to-split-array/description/) |
+| 1480.Running Sum of 1d Array                         | [Question Link](https://leetcode.com/problems/running-sum-of-1d-array/description/) |
+| 1413. Minimum Value to Get Positive Step by Step Sum | [Question Link](https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum/description/) |
+| 2090. K Radius Subarray Averages                     | [Question Link](https://leetcode.com/problems/k-radius-subarray-averages/description/) |
+
