@@ -8,6 +8,6 @@
 | Two Sum (Sorted Array)        | [Question Link](https://www.hellointerview.com/learn/code/two-pointers/two-sum) |
 | 344.Reverse String            | [Question Link](https://leetcode.com/problems/reverse-string/description/) |
 | 977.Squares of a Sorted Array | [Question Link](https://leetcode.com/problems/squares-of-a-sorted-array/description/) |
-| Merge Two Sorted Arrays       | [Question Link](https://www.naukri.com/code360/problems/ninja-and-sorted-arrays_1214628) |
+| Merge Two Sorted Arrays       | Solve it on Python Compiler                                  |
 | 392.Is Subsequence            | [Question Link](https://leetcode.com/problems/is-subsequence/description/) |
 

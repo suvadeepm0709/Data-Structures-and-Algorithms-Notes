@@ -175,3 +175,110 @@ class Solution:
 
 ---
 
+**Q5**: Merge Two Sorted Arrays
+
+Given two sorted integer arrays `arr1` and `arr2` , return a new array that combines both of them and is also sorted 
+
+Example : 
+
+```bash
+arr1 = [1,4,7,20]
+arr2 = [3,5,6]
+final_output = [1,3,4,5,6,7,20]
+```
+
+Function Defination :
+
+```python
+def combine(arr1,arr2):
+```
+
+**Solution**:
+
+###### Algorithm ➡️
+
+1. Initialise two pointers, `i = 0` and `j = 0`, to track the elements of `arr1` and `arr2`.
+2. Create an empty result array `ans`.
+3. While both pointers are within their respective arrays:
+   - Compare `arr1[i]` and `arr2[j]`.
+   - Append the smaller element to `ans`.
+   - Move the pointer of the array from which the element was taken forward.
+4. Append the remaining elements of `arr1`, if any.
+5. Append the remaining elements of `arr2`, if any.
+6. Return `ans`.
+
+Implementation ➡️
+
+```python
+def combine(arr1, arr2):
+    # ans is the answer
+    ans = []
+    i = j = 0
+    while i < len(arr1) and j < len(arr2):
+        if arr1[i] < arr2[j]:
+            ans.append(arr1[i])
+            i += 1
+        else:
+            ans.append(arr2[j])
+            j += 1
+    
+    while i < len(arr1):
+        ans.append(arr1[i])
+        i += 1
+    
+    while j < len(arr2):
+        ans.append(arr2[j])
+        j += 1
+    
+    return ans
+```
+
+###### Complexity ➡️
+
+- Time :\[O(n+m)\]
+- Space :\[O(1)\]
+
+---
+
+**Q2**: [392.Is Subsequence](https://leetcode.com/problems/is-subsequence/description/)
+
+Given two strings `s` and `t`, return `true` *if* `s` *is a **subsequence** of* `t`*, or* `false` *otherwise*.
+
+A **subsequence** of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., `"ace"` is a subsequence of `"abcde"` while `"aec"` is not).
+
+**Solution**:
+
+###### Algorithm ➡️
+
+1. Initialise two pointers:
+   - `i = 0` to track string `s`.
+   - `j = 0` to track string `t`.
+2. While both pointers are within their respective strings:
+   - If `s[i] == t[j]`, increment `i` to move to the next character in `s`.
+   - Increment `j` to move through `t`.
+3. If `i == len(s)`, all characters of `s` were found in the correct order in `t`. Return `True`.
+4. Otherwise, return `False`.
+
+###### Implementation ➡️
+
+```python
+class Solution:
+    def isSubsequence(self, s: str, t: str) -> bool:
+        i = 0
+        j = 0
+
+        while i < len(s) and j < len(t):
+            if s[i] == t[j]:
+                i += 1
+            j += 1
+
+        return i == len(s)
+```
+
+###### Complexity ➡️
+
+- **Time:** \[O(n)\] , where `n` is the length of `t`.
+- **Space:** \[O(1)\]
+
+---
+

@@ -144,7 +144,7 @@ def fn(arr):
         # Update the answer
 ```
 
-## 9. Why Is Sliding Window Efficient?
+## Why Is Sliding Window Efficient?
 
 ### Number of Subarrays
 
@@ -177,5 +177,4 @@ $$
 - Therefore, the average cost per iteration is O(1).
 
 **Overall Time Complexity:** O(n), assuming O(1) logic per window update.
-
 
