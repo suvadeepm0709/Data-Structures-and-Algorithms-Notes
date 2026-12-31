@@ -231,3 +231,16 @@ my_list = []
   - Subarray / Substring → Contiguous.
   - Subsequence → Order preserved, gaps allowed.
   - Subset → Order and contiguity do not matter
+
+## `my_list[-1]`
+
+- `my_list = [1,2,3,4]` . What does `my_list[-1]` return in Python ? 
+
+  - The last element of the list 
+
+    ```python
+    my_list[-1] ➡️ 4
+    ```
+
+    
+

@@ -101,7 +101,7 @@ def answer_queries(nums, queries, limit):
 def answer_queries(nums, queries, limit):
     prefix = [nums[0]]
     for i in range(1, len(nums)):
-        prefix.append(nums[i] + prefix[-1])
+        prefix.append(nums[i] + prefix[i-1])
     
     ans = []
     for x, y in queries:
@@ -147,7 +147,7 @@ class Solution:
         
         prefix = [nums[0]]
         for i in range(1, n):
-            prefix.append(nums[i] + prefix[-1])
+            prefix.append(nums[i] + prefix[i - 1])
 
         ans = 0
         for i in range(n - 1):
