@@ -9,7 +9,7 @@
 
 ### Why O(n²)?
 
-- When building a string one character at a time, previously existing characters may need to be copied again during each concatenation.
+- When building a string one character at a time, previously existing characters  need to be copied again during each concatenation.
 
 - For a string of length `n`:
 
@@ -70,7 +70,8 @@ Invalid:
 
 ### Substring
 
-A **contiguous** section of a string.
+- A **contiguous** section of a string.
+
 - Characters must appear in their original relative order.
 
 **Example:**

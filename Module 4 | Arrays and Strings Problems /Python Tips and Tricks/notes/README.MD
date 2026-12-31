@@ -37,3 +37,35 @@ abs(-5) # 5
 my_list = []
 ```
 
+## `.join()`
+
+- Joins elements of an iterable into a single string using a specified separator.
+
+### Syntax
+
+```python
+separator.join(iterable)
+```
+
+### Examples
+
+```python
+words = ["Hello", "World"]
+
+" ".join(words)
+# "Hello World"
+
+", ".join(words)
+# "Hello, World"
+
+"".join(["P", "y", "t", "h", "o", "n"])
+# "Python"
+```
+
+### Complexity
+
+Let `n` be the total number of characters in the resulting string and `m` be the number of elements.
+
+- **Time:** O(n + m) — Processes all elements and constructs the resulting string.
+- **Space:** O(n) — Creates a new string containing all elements.
+
