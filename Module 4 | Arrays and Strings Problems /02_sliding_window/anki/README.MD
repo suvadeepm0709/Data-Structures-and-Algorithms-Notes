@@ -309,7 +309,7 @@ Output: 700
 Explanation: arr2 + arr3 = 700, which is maximum.
 ```
 
-
+Question Link - [Max Sum Subarray of Size K]( https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1)
 
 **Solution**:
 
@@ -342,8 +342,6 @@ Given an array of positive integers `nums` and an integer `k`, find the length o
 Example:
 
 `k = 8` , `nums = [3,1,2,7,4,2,1,1,5]`, Output : `4` 
-
-Question Link ➡️ [Longest Subarray with Sum at Most K](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1)
 
 **Solution**:
 
