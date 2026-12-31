@@ -293,3 +293,119 @@ class Solution:
 - Time :\[O(n)\]
 - Space : \[O(1)\]
 
+**Q7**: Template for fixed window size 
+
+Given an array of integers **nums[]** and a number **k**. Return the maximum sum of a subarray of size k.
+
+```python
+def fn(nums,k):
+```
+
+Example 
+
+```
+Input: nums[] = [100, 200, 300, 400], k = 2
+Output: 700
+Explanation: arr2 + arr3 = 700, which is maximum.
+```
+
+
+
+**Solution**:
+
+```python
+def fn(nums,k):
+  curr = 0
+  for i in range(k):
+    curr += nums[i]
+	
+  ans = curr
+	
+  for i in range(k,len(nums)):
+    curr += nums[i] - nums[i-k]
+		ans = max(ans,curr)
+	
+	return ans
+```
+
+###### Complexity ➡️
+
+- Time :O(n)
+- Space :O(1)
+
+**Q8**:Template for best valid subarray
+
+Longest Subarray with Sum at Most K
+
+Given an array of positive integers `nums` and an integer `k`, find the length of the longest subarray whose sum is less than or equal to `k`.
+
+Example:
+
+`k = 8` , `nums = [3,1,2,7,4,2,1,1,5]`, Output : `4` 
+
+Question Link ➡️ [Longest Subarray with Sum at Most K](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1)
+
+**Solution**:
+
+```python
+def find_length(nums, k):
+    # curr is the current sum of the window
+    left = 0
+    curr = 0
+    ans = 0
+    for right in range(len(nums)):
+        curr += nums[right]
+        while curr > k:
+            curr -= nums[left]
+            left += 1
+        ans = max(ans, right - left + 1)
+    
+    return ans
+
+```
+
+Time :O(n)
+
+Space :O(1)
+
+**Q9**: Template for number of valid subarrays
+
+You are given an array of integers `nums` and an integer `k`.
+
+Return the number of contiguous subarrays where the **product** of all the elements in the **subarray** is **strictly less** than `k`.
+
+**Example :**
+
+```
+Input:nums = [10, 5, 2, 6]k = 100
+Output: 8
+Explanation: The 8 subarrays that have product less than 100 are:
+[10], [5], [2], [6], [10, 5], [5, 2], [2, 6], [5, 2, 6]
+Note that [10, 5, 2] is not included as the product of 100 is not strictly less than k.
+```
+
+Question Link ➡️ [Subarray Product Less than K](https://leetcode.com/problems/subarray-product-less-than-k/)
+
+
+
+**Solution**:
+
+```python
+def numSubarrayProductLessThanK(self, nums: list[int], k: int) -> int:
+
+        if k <=1:
+            return 0
+        left = 0 
+        curr = 1 
+        ans = 0 
+
+        for right in range(len(nums)):
+            curr *= nums[right]
+
+            while curr>= k :
+                curr //= nums[left]
+                left += 1
+            ans += right - left + 1
+        return ans
+```
+
