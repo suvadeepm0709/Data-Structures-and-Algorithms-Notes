@@ -136,3 +136,125 @@ class Solution:
 
 - **Time:** O(n)
 - **Space:** O(n)
+
+---
+
+**Q5**: [1480.Running Sum of 1d array](https://leetcode.com/problems/running-sum-of-1d-array/description/)
+
+Given an array `nums`. We define a running sum of an array as `runningSum[i] = sum(nums[0]…nums[i])`.
+
+Return the running sum of `nums`.
+
+**Solution**:
+
+###### **Algorithm**:
+
+1. Initialise `prefix` with the first element of `nums`.
+2. Iterate through `nums` starting from index `1`.
+3. Add the current element to the last element of `prefix`.
+4. Append the resulting cumulative sum to `prefix`.
+5. Return `prefix`.
+
+###### Implementation ➡️
+
+```python
+class Solution:
+    def runningSum(self, nums: list[int]) -> list[int]:
+        prefix = [nums[0]]
+        for i in range(1,len(nums)):
+            prefix.append(nums[i] + prefix[i - 1])
+        return prefix
+```
+
+###### **Complexity**:
+
+- **Time:** O(n)
+- **Space:** O(n)
+
+---
+
+**Q6**: [Minimum Value to Get Positive Step by Step Sum](https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum/description/)
+
+Given an array of integers `nums`, you start with an initial **positive** value *startValue**.*
+
+In each iteration, you calculate the step by step sum of *startValue* plus elements in `nums` (from left to right).
+
+Return the minimum **positive** value of *startValue* such that the step by step sum is never less than 1.
+
+**Solution**:
+
+###### Algorithm ➡️
+
+1. Initialise `minVal = 0` and `total = 0`.
+2. Iterate through the array and calculate the running sum.
+3. Track the minimum prefix sum using `minVal`.
+4. Return `1 - minVal` to obtain the minimum positive starting value that keeps every running sum at least `1`.
+
+###### Implementation ➡️
+
+```python
+def minStartValue(nums):
+    minVal = 0
+    total = 0
+
+    for i in range(len(nums)):
+        total += nums[i]
+        minVal = min(minVal, total)
+
+    return 1 - minVal
+```
+
+###### Complexity
+
+- **Time:** O(n)
+- **Space:** O(1)
+
+---
+
+**Q7**:  [2090. K Radius Subarray Averages](https://leetcode.com/problems/k-radius-subarray-averages/description/)
+
+You are given a **0-indexed** array `nums` of `n` integers, and an integer `k`.
+
+The **k-radius average** for a subarray of `nums` **centered** at some index `i` with the **radius** `k` is the average of **all** elements in `nums` between the indices `i - k` and `i + k` (**inclusive**). If there are less than `k` elements before **or** after the index `i`, then the **k-radius average** is `-1`.
+
+Build and return *an array* `avgs` *of length* `n` *where* `avgs[i]` *is the **k-radius average** for the subarray centered at index* `i`.
+
+The **average** of `x` elements is the sum of the `x` elements divided by `x`, using **integer division**. The integer division truncates toward zero, which means losing its fractional part.
+
+- For example, the average of four elements `2`, `3`, `1`, and `5` is `(2 + 3 + 1 + 5) / 4 = 11 / 4 = 2.75`, which truncates to `2`.
+
+**Solution**:
+
+```python
+class Solution:
+    def getAverages(self, nums: list[int], k: int) -> list[int]:
+
+        n = len(nums)
+        # build prefix sum 
+        prefix =[nums[0]]
+        for i in range(1,len(nums)):
+            prefix.append(nums[i] + prefix[i-1])
+        
+        #create return list
+        averages = [-1] * n
+
+        #if window size greater than list return averages
+        window_size = 2 * k +1
+        if window_size > n :
+            return averages 
+
+        # Calculate averages for valid indices
+        for i in range(k,n-k):
+            left_bound = i-k
+            right_bound = i+k
+            subArraySum = prefix[right_bound] - prefix[left_bound] + nums[left_bound]
+            average = subArraySum // window_size
+            averages[i] = average
+
+        return averages
+```
+
+###### Complexity ➡️
+
+- **Time:** O(n)
+- **Space:** O(n)
