@@ -1,5 +1,7 @@
 # Chap 1 | Hashing(Anki Notes) 
 
+Anki Tag ➡️ 01-hashing
+
 **Q1**: What is a hash function ? 
 
 **Solution**:
@@ -42,7 +44,7 @@ Note ➡️ This is an illustrative, inefficient hash function, not a practical 
 
 **Solution**:
 
-- Combines a hash function with an array to map keys to values 
+- Hash map combines a hash function with an array to map keys to values 
   - Arrays : `index ➡️ value`
   - Hash Maps : `key ➡️ value`
 
@@ -64,7 +66,7 @@ Note ➡️ This is an illustrative, inefficient hash function, not a practical 
 
 Ordered data structure preserves insertion order , unordered data structure does not preserve insertion order
 
-**Q2**: When we iterate over a hash map (dict in python) is insertion preserved and in general also
+**Q2**: When we iterate over a hash map (dict in python) is insertion preserved and in general what happens is insertion order preserved
 
 **Solution**:
 
@@ -107,7 +109,6 @@ print("name" in dic)  #Check Existance
 
 - Average O(1) operations
 - No need to know the maximum key size in advance.
-- Store key-value pairs using hashable keys
 
 **Q9**: What are the disadvantages /Trade-offs of hashmaps over arrays ? 
 
