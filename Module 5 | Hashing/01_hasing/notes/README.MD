@@ -1,0 +1,45 @@
+# Chap 1 | Hashing
+
+## Data Structures 
+
+- **Data Structure:** A format for organising data efficiently.
+- Two main components:
+  - **Interface (How to use)**
+    - Defines available operations, inputs and expected outputs.
+    - Acts as a contract for interacting with the data structure.
+    - Example (list): `append()`, `insert()`, `remove()`
+  - **Implementation (How it works)**
+    - Defines how data is stored and operations are performed internally.
+    - Example (Dynamic Array): memory allocation, tracking size, resizing and shifting elements.
+
+Note ➡️ **Interview Focus:** Understand and use built-in data structure interfaces. Know basic implementation concepts, but don't memorise internal details or implement them from scratch unless required.
+
+## Hash Function
+
+### Hashing 
+
+- **Hash Function:** A deterministic function that converts an input (**key**) into an integer within a fixed range `[0, x - 1]`
+
+- Same key always produces the same hash value
+
+- **Example : Simplified string hash function**
+
+  1. Initialise `total = 0`.
+
+  2. Iterate through each character:
+
+     - Convert it to its alphabet position (`a = 1`, `b = 2`, etc.).
+     - Multiply by its 1-based string position (`index + 1`).
+     - Add the result to `total`
+
+  3. Apply modulo `x` to restrict the result to `[0, x - 1]`
+
+     ```math
+     
+     \text{hash} = total \bmod x
+     
+     ```
+
+- **Example:** `"abc"` → \(1(1)+2(2)+3(3)=14\). If \(x=10\), hash = `4`.
+
+Note ➡️ This is an illustrative, inefficient hash function, not a practical implementation.
