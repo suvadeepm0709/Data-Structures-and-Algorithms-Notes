@@ -94,3 +94,55 @@ Note ➡️ This is an illustrative, inefficient hash function, not a practical 
 - Dictionary operations are average O(1) with respect to the number of stored entries n.
 - Hashing a string of length m can take O(m).
 - Therefore, O(1) dictionary operations do not necessarily mean the entire operation is independent of key size.
+
+## HashSets
+
+- **HashSet (**`set`  in python): An unordered collection of unique elements implemented using hashing.
+
+- Stores elements only, unlike Hashmaps (dictionaries in python) which store key-value pairs.
+
+- **Uniqueness:** Duplicate elements are ignored; adding the same element repeatedly does not increase its count.
+
+  ```python
+  s = set()
+  
+  s.add(10)
+  s.add(10)       # Duplicate ignored
+  
+  print(10 in s)  # True
+  print(len(s))   # 1
+  ```
+
+
+## Arrays as Dictionary Keys(Python)
+
+- **Problem:** Lists are mutable and therefore cannot be used as dictionary keys.
+
+- **Solution:** Convert the list into an immutable tuple using `tuple(arr)`.
+
+  ```python
+  arr = [1, 51, 163]
+  
+  key1 = tuple(arr)       # (1, 51, 163)
+  
+  dic = {}
+  dic[key1] = "value"
+  ```
+
+- Note ➡️
+
+  - Tuples are immutable, but are hashable only if **all their elements are hashable**
+
+  - A tuple containing a mutable object like a `list` or `set`is unhashable.
+
+  - Dictionary keys must be hashable.
+
+    ```python
+    (1, 2, 3)       # Hashable
+    (1, "hello")    # Hashable
+    (1, [2, 3])     # Unhashable
+    (1, {2, 3})     # Unhashable
+    ```
+
+  - **Key Takeaway**: A tuple is usable as a dictionary key only if every element inside it is hashable.
+

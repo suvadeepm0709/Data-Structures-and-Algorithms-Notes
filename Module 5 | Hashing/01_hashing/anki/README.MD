@@ -123,3 +123,52 @@ print("name" in dic)  #Check Existance
 
 Python dictionary operations (lookup, insertion, deletion) are average **O(1)** with respect to the number of stored entries (n). However, hashing a string key of length m can take **O(m)**, so the overall operation is not necessarily independent of **key size**
 
+**Q11**: What is a Hashset (set in Python) ? 
+
+**Solution**:
+
+- **HashSet (**`set`in python):An unordered collection of unique elements implemented using hashing.
+
+- Stores elements only, unlike dictionaries which store key-value pairs.
+
+- **Uniqueness:** Duplicate elements are ignored; adding the same element repeatedly does not increase its count.
+
+  ```python
+  s = set()
+  
+  s.add(10)
+  s.add(10)       # Duplicate ignored
+  
+  print(10 in s)  # True
+  print(len(s))   # 1
+  ```
+
+
+**Card 12**: 
+
+**Q1**: Lists are mutable and therefore cannot be used as dictionary keys .So what is the solution in Python ? 
+
+**Solution**:
+
+- Convert the list into an immutable tuple using `tuple(arr)`
+
+  ```python
+  arr = [1, 51, 163]
+  
+  key1 = tuple(arr)       # (1, 51, 163)
+  
+  dic = {}
+  dic[key1] = "value"
+  ```
+
+**Q2**: A tuple is hashable only if _____________. A tuple containing a mutable object like a \________ is unhashable.
+
+**Solution**:
+
+A tuple is hashable only if **all its elements are hashable**. A tuple containing a mutable object like a **list or set** is unhashable.
+
+**Q3**: Python dictionary keys must be ____________. Therefore, a tuple like `(1, 2, 3)` is a valid key, but `(1, [2, 3])` is ____________.
+
+**Solution**:
+
+Python dictionary keys must be **hashable**. Therefore, a tuple like `(1, 2, 3)` is a valid key, but `(1, [2, 3])` is **not a valid key**.

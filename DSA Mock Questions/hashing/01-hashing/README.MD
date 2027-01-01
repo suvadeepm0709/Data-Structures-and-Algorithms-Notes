@@ -103,3 +103,30 @@ Unordered - does not gurantee insertion order
 - **Space:** Dictionaries generally use more memory than lists.
 - **Resizing:** Dictionaries may allocate extra capacity and reorganise entries as they grow.
 
+**Q10**: What is a hashset ? 
+
+**Solution**:
+
+- **HashSet (**`set`in python):An unordered collection of unique elements implemented using hashing.
+
+- Stores elements only, unlike dictionaries which store key-value pairs.
+
+- **Uniqueness:** Duplicate elements are ignored; adding the same element repeatedly does not increase its count.
+
+  ```python
+  s = set()
+  
+  s.add(10)
+  s.add(10)       # Duplicate ignored
+  
+  print(10 in s)  # True
+  print(len(s))   # 1
+  ```
+
+
+**Q11**: Can we use an array as a key in a hashmap ? 
+
+**Solution**:
+
+- We cannot use an array as a key in a hashmap as , hashmap keys need to be immutable and arrays are mutable
+
