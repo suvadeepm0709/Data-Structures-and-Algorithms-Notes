@@ -43,3 +43,34 @@ Note ➡️ **Interview Focus:** Understand and use built-in data structure inte
 - **Example:** `"abc"` → \(1(1)+2(2)+3(3)=14\). If \(x=10\), hash = `4`.
 
 Note ➡️ This is an illustrative, inefficient hash function, not a practical implementation.
+
+## What's the point of hash function ? 
+
+### Hash maps(Hash Tables/Dictionaries)
+
+- **Hash Map:** An unordered data structure that stores **key-value pairs**.(Python Preserves insertion order)
+- Combines a hash function with an array to map keys to values.
+  - Arrays: `index → value`
+  - Hash Maps: `key → value`
+- Hash functions convert keys into integer indices, allowing keys beyond ordinary integer indices.
+- **Keys:** Generally immutable (language-dependent).In Python Keys must be immutable
+- **Values:** Can be any data type.
+
+### Operations(Average Case):
+
+- Insert / Add: O(1)
+- Remove: O(1)
+- Update value: O(1)
+- Check key existence: O(1)
+- Access value by key: O(1)
+
+### **Iteration:**
+
+- Can iterate over keys and values.
+- Order is not necessarily guaranteed by the data structure; behaviour depends on the language and implementation.
+- Python dictionaries preserve insertion order.
+
+### Ordered vs Unordered
+
+- **Ordered:** Remembers insertion order.
+- **Unordered:** Does not guarantee insertion order.

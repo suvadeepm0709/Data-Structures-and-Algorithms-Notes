@@ -29,3 +29,60 @@
 - **Example:** `"abc"` → \(1(1)+2(2)+3(3)=14\). If \(x=10\), hash = `4`.
 
 Note ➡️ This is an illustrative, inefficient hash function, not a practical implementation.
+
+**Q2**: What is a hash map ? 
+
+**Solution**: 
+
+- An unordered data structure that stores key-value pairs
+- Python preserves insertion order
+
+**Q3**: Are Keys of a hash map mutable or immutable ? 
+
+**Solution**: 
+
+- Keys : Generally immutable (language dependent)
+- In Python keys must be immuatble
+
+**Q4**: What data types are the values of a hash map ? 
+
+**Solution**:
+
+- values can be of any data type 
+
+**Q5**: What are the time complexities of the following operations in a hash map ? 
+
+| Operations          | Time Complexity |
+| ------------------- | --------------- |
+| Insert /add         |                 |
+| Remove              |                 |
+| Update value        |                 |
+| Check Key Existance |                 |
+| Access value by key |                 |
+
+**Solution**: 
+
+
+
+| Operations          | Time Complexity |
+| ------------------- | --------------- |
+| Insert /add         | O(1)            |
+| Remove              | O(1)            |
+| Update value        | O(1)            |
+| Check Key Existance | O(1)            |
+| Access value by key | O(1)            |
+
+**Q6**: Ordered vs Unordered data structure 
+
+**Solution**:
+
+Ordered - remembers insertion order 
+
+Unordered - does not gurantee insertion order
+
+**Q7**: Is order guranteed when we iterate over a hash map ? 
+
+**Solution**:
+
+- order is not necessarily guranteed by the data structure 
+- Python dictionaries preserve insertion order
