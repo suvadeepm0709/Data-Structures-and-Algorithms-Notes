@@ -172,3 +172,115 @@ A tuple is hashable only if **all its elements are hashable**. A tuple containin
 **Solution**:
 
 Python dictionary keys must be **hashable**. Therefore, a tuple like `(1, 2, 3)` is a valid key, but `(1, [2, 3])` is **not a valid key**.
+
+**Card 13**: Interface
+
+###### Declaration and Initialisation
+
+**Q1**: Declare an empty dictionary 
+
+**Solution**:
+
+`dic ={}`
+
+**Q2**: Declare a dictionary with the following key value pairs : 1: 2, 5:3 , 7:2 
+
+**Solution**:
+
+`dic ={1:2,5:3,7:2}`
+
+###### Checking Key Existance
+
+**Q3**:
+
+```python
+my_dic = {1:2,5:3,7:2}
+```
+
+How can we check whether key 5 exists in the dictionary and also tell the Time Complexity of the operation
+
+**Solution**:
+
+```python
+my_dict ={1:2,5:3,7:2}
+print(5 in my_dict) # True as Key 5 exists in the dictionary
+```
+
+Time :O(1)
+
+Note ➡️ Accessing a non-existent key raises `KeyError`
+
+###### Insertion and updating
+
+**Q4**:
+
+Use ___________ to insert or update a dictionary entry.
+
+- If the key exists → _____________
+- If the key doesn't exist → _____________
+
+Average TC: ____________
+
+**Solution**:
+
+Use **`dic[key] = value`** to insert or update a dictionary entry.
+
+- If the key exists → **its value is updated.**
+- If the key doesn't exist → **a new key-value pair is inserted**
+
+Average TC: **O(1)**
+
+###### Deleting Key Value pairs
+
+Use ____________ to remove a key-value pair from a dictionary.
+
+Average TC: _________.
+
+If the key doesn't exist, Python raises _________.
+
+**Solution**:
+
+ Use **`del dic[key]`** to remove a key-value pair from a dictionary.
+
+Average TC: **c2::O(1)**.
+
+If the key doesn't exist, Python raises **`KeyError`**.
+
+###### Dictionary Length
+
+Use _________ to get the number of key-value pairs in a dictionary.
+
+TC: ___________
+
+**Solution**:
+
+Use **`len(dic)`** to get the number of key-value pairs in a dictionary.
+
+TC: **O(1)**
+
+###### Iterating 
+
+iterate over the keys and values in the given dictionary and state the time and space complexity 
+
+```python 
+my_dict = {1:5,3:2,7:3}
+
+```
+
+**Solution**:
+
+```python
+my_dict = {1:5,3:2,7:3}
+
+keys = my_dict.keys()
+for key in keys:
+	print(key)
+
+
+
+values = my_dict.values()
+for value in values:
+	print(value)
+```
+
+Time :O(n)
