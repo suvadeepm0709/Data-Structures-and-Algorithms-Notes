@@ -86,3 +86,20 @@ Unordered - does not gurantee insertion order
 
 - order is not necessarily guranteed by the data structure 
 - Python dictionaries preserve insertion order
+
+**Q8**: What are the advantages of Hashmaps over arrays ? 
+
+**Solution**:
+
+- Average O(1) operations
+- No need to know the maximum key size in advance.
+- Store key-value pairs using hashable keys.
+
+**Q9**: What are the disadvantages/trade-offs of hashmaps over arrays ? 
+
+**Solution**:
+
+- **Overhead:** Hashing keys adds computational overhead; for small inputs, a list may be faster.
+- **Space:** Dictionaries generally use more memory than lists.
+- **Resizing:** Dictionaries may allocate extra capacity and reorganise entries as they grow.
+

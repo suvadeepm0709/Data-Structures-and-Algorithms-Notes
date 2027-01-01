@@ -74,3 +74,23 @@ Note ➡️ This is an illustrative, inefficient hash function, not a practical 
 
 - **Ordered:** Remembers insertion order.
 - **Unordered:** Does not guarantee insertion order.
+
+## Hashmaps vs Dictionaries
+
+### Advantages of Hashmaps over arrays
+
+- Average O(1) operations
+- No need to know the maximum key size in advance.
+- Store key-value pairs using hashable keys.
+
+### Disadvantages /Trade-offs of Hashmaps over arrays
+
+- **Overhead:** Hashing keys adds computational overhead; for small inputs, a list may be faster.
+- **Space:** Dictionaries generally use more memory than lists.
+- **Resizing:** Dictionaries may allocate extra capacity and reorganise entries as they grow.
+
+### Important Complexity Details
+
+- Dictionary operations are average O(1) with respect to the number of stored entries n.
+- Hashing a string of length m can take O(m).
+- Therefore, O(1) dictionary operations do not necessarily mean the entire operation is independent of key size.

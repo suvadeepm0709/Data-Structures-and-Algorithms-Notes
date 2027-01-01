@@ -1,4 +1,4 @@
-# Chap 1 | Hashing 
+# Chap 1 | Hashing(Anki Notes) 
 
 **Q1**: What is a hash function ? 
 
@@ -92,4 +92,34 @@ Ordered data structure preserves insertion order , unordered data structure does
 | Access value by key | O(1)            |
 
 
+
+```python
+dic ={}
+dic["name"] ="Alex"   #insert
+dic["name"] = "John"  #Update
+print(dic["name"])    #Access
+print("name" in dic)  #Check Existance
+```
+
+**Q8**: What are the advantages of Hashmaps over arrays ? 
+
+**Solution**:
+
+- Average O(1) operations
+- No need to know the maximum key size in advance.
+- Store key-value pairs using hashable keys
+
+**Q9**: What are the disadvantages /Trade-offs of hashmaps over arrays ? 
+
+**Solution**:
+
+- **Overhead:** Hashing keys adds computational overhead; for small inputs, a list may be faster.
+- **Space:** Dictionaries generally use more memory than lists.
+- **Resizing:** Dictionaries may allocate extra capacity and reorganise entries as they grow.
+
+**Q10**: Python dictionary operations (lookup, insertion, deletion) are average __________ with respect to the number of stored entries (n). However, hashing a string key of length m can take _____________, so the overall operation is not necessarily independent of _________
+
+**Solution**:
+
+Python dictionary operations (lookup, insertion, deletion) are average **O(1)** with respect to the number of stored entries (n). However, hashing a string key of length m can take **O(m)**, so the overall operation is not necessarily independent of **key size**
 
